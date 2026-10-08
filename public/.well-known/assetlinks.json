@@ -1,0 +1,12 @@
+[
+  {
+    "relation": [ "delegate_permission/common.handle_all_urls" ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fitbul.fitbulapp",
+      "sha256_cert_fingerprints": [
+        "26:00:34:93:1F:A0:87:D4:7C:56:23:4E:42:C5:7B:61:8F:BF:5D:B7:20:33:10:97:0D:8A:35:44:4B:D7:02:61"
+      ]
+    }
+  }
+]

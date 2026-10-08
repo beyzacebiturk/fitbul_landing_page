@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "8K7XZ9VV66.com.fitbul.fitbulapp",
+        "paths": [ "/challenge", "/challenge/*" ]
+      }
+    ]
+  }
+}
